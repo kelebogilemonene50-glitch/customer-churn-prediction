@@ -1,0 +1,14 @@
+{
+    "Logistic Regression": {
+        "accuracy": 0.8055358410220014,
+        "churn_precision": 0.6572327044025157,
+        "churn_recall": 0.5588235294117647,
+        "churn_f1_score": 0.6040462427745664
+    },
+    "Random Forest": {
+        "accuracy": 0.7700496806245565,
+        "churn_precision": 0.5592417061611374,
+        "churn_recall": 0.6310160427807486,
+        "churn_f1_score": 0.592964824120603
+    }
+}
