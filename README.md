@@ -115,6 +115,7 @@ The project uses the following risk thresholds:
 These thresholds are project-defined and can be adjusted depending on business requirements.
 
 ## Interactive Dashboard
+![Customer Churn Dashboard](docs/customer_churn_dashboard_walkthrough.png)
 
 The Streamlit dashboard provides:
 
